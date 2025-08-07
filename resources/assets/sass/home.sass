@@ -1,0 +1,407 @@
+@import "./_landing"
+
+body
+  overflow-x: hidden
+
+.card-img-top
+  border-radius: 0
+
+#alter-section
+  background: url("/assets/images/3-dark-min.png")
+  background-size: cover
+  background-repeat: no-repeat
+  background-position: center
+  height: auto
+  padding-bottom: 4rem
+  display: none
+  @media screen and (max-width: 837px)
+    display: flex
+    #watch-video
+      background: #fff !important
+#alter-section-carousel
+    @media screen and (max-width: 837px)
+      display: none
+
+.seccion1
+  .carousel
+    margin-left: -1rem
+    margin-right: -1rem
+    .carousel-item
+      height: 30rem
+  .images
+    margin: 0 auto
+  .contenido
+    // display: none
+    @media screen and (max-width: 837px)
+      display: inline
+  .h1 
+    padding-top: 1rem !important
+    font-size: 2.5rem
+    padding-left: 1rem
+    padding-bottom: 2rem
+    color: #fff
+    a
+      color: #fff
+  p
+    font-size: 1.5rem
+    padding-left: 1rem
+    margin-top: 1rem
+    color: #fff
+  button
+    width: 100%
+    border-radius: 5rem !important
+    font-size: 1rem !important
+    margin-top: 3rem
+
+.seccion2
+  padding-bottom: 5rem
+  padding-top: 5rem
+  .img_play
+    width: 14rem
+    margin: 1rem
+    padding-top: 0.3rem
+  .img_app_store
+    padding-top: 1rem
+    margin: 1rem
+    width: 12rem
+  @media screen and (max-width: 837px)
+    display: none
+  .h1 
+    font-size: 2.5rem
+    color: $color-primary
+    a
+      color: $color-primary
+  p
+    font-size: 1.5rem
+    margin-top: 1rem
+    color: $Texto
+    @media screen and (max-width: 837px) 
+      margin-top: 5rem !important
+      text-align: center !important
+      justify-content: center !important
+      float: none !important
+      height: 33rem !important
+  button
+    width: 100%
+    border-radius: 5rem !important
+    font-size: 1rem !important
+    padding: .5rem
+    margin-top: 2rem
+  
+.seccion3 
+  background: #88c8ff59 !important
+  padding-left: 4rem
+  padding-right: 4rem
+  text-align: center
+  color: $color-primary !important
+  padding-top: 2rem
+  padding-bottom: 2rem
+  @media screen and (max-width: 837px)
+    display: none
+  #lightgallery
+    .gallery-item
+      width: 24%
+      margin-bottom: 2rem
+      float: left
+  img
+    width: 100%
+  p
+    font-size: 1rem
+    padding: 1rem
+    color: $color-primary
+    font-weight: 600
+  h2
+    text-align: center
+    width: 100%
+    margin-bottom: 5rem
+    font-weight: 300
+    font-size: 2.5rem
+
+.seccion4
+  width: 100%
+  padding-top: 2rem
+  border-radius: 1px solid #000
+  @media screen and (max-width: 837px)
+    padding-bottom: 4rem
+  .fondo
+    height: 35rem
+    background: url(/assets/images/Capa-4-min.png)
+    background-size: cover
+    background-repeat: no-repeat
+    background-position: center
+    background-size: 22rem
+    padding: 0
+    margin: 0
+    @media screen and (max-width: 758px)
+      display: none
+  h5
+    color: $Texto
+    text-align: center
+    padding-bottom: 3rem
+  h1
+    text-align: center
+    color: $Texto
+    font-size: 2rem
+  h3
+    color: $color-primary
+    text-align: center
+    padding-top: 3rem
+    font-size: 3rem
+    margin-bottom: 2rem
+  p
+    color: $Texto
+    font-size: 1rem
+    text-align: center
+    padding-bottom: 3rem
+  a 
+    background: $color-primary
+    color: #fff
+  #download-btns
+    display: none
+    @media screen and (max-width: 837px)
+      margin-top: 2rem
+      display: flex
+
+#prices
+  background: $color-primary
+  padding-bottom: 4rem
+  padding-top: 4rem
+  #controls
+    margin-bottom: 2rem
+    h4
+      text-align: center
+      margin-bottom: 3rem
+      font-size: 2rem
+      color: #fff
+      small
+        font-size: 1rem
+    .control-price
+      background-color: #fff
+      border: none
+      padding: 2rem
+      border-radius: 50%
+      width: 6rem
+      height: 6rem
+      font-size: 2rem
+      text-align: center
+      box-sizing: border-box
+      color: $color-primary
+      box-shadow: 0.2rem 0.2rem 0.2rem rgba(0, 0, 0, .3)
+      cursor: pointer
+      transform: scale(.7)
+      i
+        vertical-align: .4rem !important
+      &:active
+        transform: scale(.6)
+    #value-sucursal
+      width: 100%
+      height: 6rem
+      border: solid
+      text-align: center
+      font-size: 4rem
+      color: #fff
+      background-color: $color-primary
+  #emulator
+    #anual-value
+      color: $color-color_text_dark
+    #card-text-total
+      text-align: center
+      margin-top: 3rem
+      line-height: 3rem
+      #total
+        color: $color-primary
+        font-size: 3.5rem
+        font-weight: lighter
+        line-height: 2rem
+      span
+        font-size: 1rem
+        color: $color-color_text
+    .btn-type-plan
+      margin-bottom: 1rem
+    .btn-type-plan.active
+      background: $color-primary !important
+      color: #fff !important
+    #try-to-pay
+      margin-top: 1rem
+      margin-bottom: 1rem
+      
+    
+.card.margin
+  @media screen and (max-width: 767px)
+    margin-bottom: 21rem !important
+    
+#testimonial-section
+  padding-top: 5rem
+  padding-bottom: 5rem
+  h2
+    margin-bottom: 4rem
+    text-align: center
+    font-size: 2.5rem
+    color: $color-color_text_dark
+  .testimonials
+    img
+      max-width: 5rem
+      margin-right: 1rem
+      float: left
+    label
+      margin-top: 2rem
+      color: $color-primary
+      font-weight: bold
+      float: left
+    p
+      color: $color-color_text
+      font-size: .8rem
+  .slick
+    div
+      box-sizing: border-box
+      padding-left: .25rem
+      padding-right: .25rem
+
+.seccion7
+  text-align: center
+  height: 30rem
+  background: url('/assets/images/2-dark-min.jpg')
+  background-attachment: fixed
+  background-position: center
+  background-repeat: no-repeat
+  background-size: cover
+  padding-top: 10rem !important
+  color: #fff !important
+  margin-bottom: .5rem !important
+  h1
+    text-align: center
+    color: white !important
+    font-size: 3rem
+    @media screen and (max-width: 837px) 
+      font-size: 1.5rem
+  p
+    color: white !important
+    font-size: 2rem
+    text-align: center
+    @media screen and (max-width: 837px) 
+      font-size: 1rem
+  .form-correo
+    margin: 0 auto
+    button
+      border-radius: 0 !important
+      background: $color-primary !important
+      color: #fff
+      border-top-right-radius: .5rem !important
+      border-bottom-right-radius: .5rem !important
+      font-size: 1.5rem
+      @media screen and (max-width: 837px) 
+        font-size: 1rem
+    input
+      border-radius: 0 !important
+      border-top-left-radius: .5rem !important
+      border-bottom-left-radius: .5rem !important
+      font-size: 1rem
+      @media screen and (max-width: 837px) 
+        font-size: 1rem
+
+.seccion8
+  height: 27rem
+  padding: 0 !important
+  background: #d5ecff
+  .fondo
+    height: 27rem
+  .form
+    color: $color-primary
+  h1
+    text-align: center
+    font-size: 2rem
+    margin: 1rem
+  input 
+    margin-bottom: 1rem
+  textarea
+    margin-bottom: 1rem
+  button 
+    background: $color-primary
+    height: 3rem
+    width: 100%
+    border-radius: .5rem !important
+    color:#fff
+    font-size: 1.5rem !important
+  
+.logo
+  height: 3rem
+
+.img-download-app
+  width: 100%
+  cursor: pointer
+
+#Caracteristicas
+  padding-top: 7rem
+  padding-bottom: 7rem
+  #icon-title
+    display: inline
+    width: 12rem
+
+.img-screen
+  cursor: pointer
+  &:hover
+    transition: .4s
+    transform: scale(1.1)
+
+.card-price
+  color: $color-primary
+  font-weight: bold
+
+.card-title
+  color: $color-primary
+  font-weight: bold
+  font-size: 1.35rem
+
+.card-text
+  color: $color-color_text
+
+p.footer-info
+  font-size: .8rem
+  color: $color-color_text !important
+
+#slide-contact
+  height: 27rem
+
+.carousel
+  margin-left: -1rem
+
+#img-tablet
+  margin-top: -17rem
+
+#modal-video
+  width: 100%
+  height: 30rem
+
+.modal-dialog
+  @media screen and (min-width: 576px)
+    max-width: 60rem !important
+
+.modal-content
+  background-color: transparent
+  border: none !important
+
+.modal-header
+  border-bottom: none
+
+.close
+  float: right
+  font-size: 1.5rem
+  font-weight: 700
+  line-height: 1
+  color: #fff !important
+  text-shadow: none
+  opacity: 1 !important
+  background: $color-primary !important
+  border-radius: 50%
+  width: 3rem
+  height: 3rem
+
+.modal
+  background: rgba(0, 0, 0, 0.5)
+
+#info-details-plans
+  margin-top: 3rem
+  p, h5, li
+    color: #fff
+  #info-details-plans-container
+    padding: 2rem

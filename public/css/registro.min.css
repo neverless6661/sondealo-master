@@ -1,0 +1,40 @@
+.sondealo-color{
+  background-color: #0658c9;
+  color: white;
+}
+.clicked{
+   background-color: red;
+   color: white;
+}
+.navbar{
+  height: 70px;
+}
+.navbar img{
+  margin: auto;
+  height: 60px;
+}
+.container-fluid{
+  margin-top: 70px;
+  padding-top: 20px;
+}
+#form-registro label{
+  margin-top: 10px;
+  margin-bottom: 1px;
+}
+#terminos-enlace{
+  color: blue;
+  text-decoration: underline;
+  cursor: pointer;
+}
+footer{
+  width: 100%;
+  margin-top: 120px;
+  padding: 20px;
+}
+
+@media(min-width:720px){
+  #form-registro{
+    margin: auto;
+    max-width: 600px;
+  }
+}

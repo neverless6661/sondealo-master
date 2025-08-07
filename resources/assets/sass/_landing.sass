@@ -1,0 +1,63 @@
+@import "./config/_general"
+
+body
+  padding-top: 4rem
+  position: relative
+
+.navbar-brand
+  img
+    width: 100%
+    max-width: 10rem
+
+footer
+  min-height: 2rem !important
+  margin-top: 2rem !important
+  background: #fff !important
+  color: #000 !important
+  text-align: center !important
+
+.nav-pills .nav-link.active, .nav-pills .show .nav-link
+  border-radius: 0.3rem
+  background-color: #064daf
+
+.navbar-toggler
+  background: #064daf
+  border-radius: .2rem
+
+.navbar-light .navbar-toggler
+  color: rgb(255, 255, 255)
+  border: none !important
+
+.nav-item
+  @media screen and (max-width: 991px)
+    width: 100% !important
+
+.iconos
+  padding: .3rem !important
+  color: $color-primary !important
+
+.nav-desing
+  background: $color-primary !important
+  border-radius: 0
+  color: #fff !important
+
+.nav-item
+  color: #fff !important
+  background:  #ffffff
+  &:hover
+    color: #000 !important
+    background: #88c8ff59 !important
+
+.nav-item a
+  color: #fff !important
+
+#reg-navs, #renew-navs
+  display: none
+
+
+.btn-factura
+  margin-bottom: 1rem
+  background-color: #0658c9 !important
+  color: #fff !important
+  border-color: #0658c9 !important
+  border-radius: 1rem
